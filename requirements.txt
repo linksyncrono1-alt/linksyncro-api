@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+gunicorn
+yt-dlp
+httpcore
+httpx
+requests
+python-multipart
+redis
+python-dotenv
